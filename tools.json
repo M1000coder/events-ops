@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Capacity sold",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Tickets sold",
+    "default": 640.0
+   },
+   {
+    "label": "Capacity",
+    "default": 850.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Ticket revenue",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Tickets",
+    "default": 640.0
+   },
+   {
+    "label": "Average price (\u20ac)",
+    "default": 34.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Break-even tickets",
+  "unit": "tickets",
+  "fields": [
+   {
+    "label": "Fixed costs (\u20ac)",
+    "default": 18400.0
+   },
+   {
+    "label": "Margin per ticket (\u20ac)",
+    "default": 27.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Bar spend per head",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Bar revenue (\u20ac)",
+    "default": 7680.0
+   },
+   {
+    "label": "Attendees",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "No-show rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "No-shows",
+    "default": 58.0
+   },
+   {
+    "label": "Tickets sold",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Staff ratio",
+  "unit": "attendees per staff",
+  "fields": [
+   {
+    "label": "Attendees",
+    "default": 640.0
+   },
+   {
+    "label": "Staff",
+    "default": 28.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Sponsor share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Sponsor income (\u20ac)",
+    "default": 6000.0
+   },
+   {
+    "label": "Total income (\u20ac)",
+    "default": 29440.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Early bird share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Early tickets",
+    "default": 210.0
+   },
+   {
+    "label": "Tickets sold",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Merch per head",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Merch revenue (\u20ac)",
+    "default": 2560.0
+   },
+   {
+    "label": "Attendees",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Queue wait estimate",
+  "unit": "min",
+  "fields": [
+   {
+    "label": "People in queue",
+    "default": 90.0
+   },
+   {
+    "label": "Served per minute",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Refund exposure",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Tickets sold",
+    "default": 640.0
+   },
+   {
+    "label": "Price (\u20ac)",
+    "default": 34.0
+   },
+   {
+    "label": "Refund rate (%)",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b*c/100"
+ },
+ {
+  "name": "Profit per attendee",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Profit (\u20ac)",
+    "default": 5240.0
+   },
+   {
+    "label": "Attendees",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
