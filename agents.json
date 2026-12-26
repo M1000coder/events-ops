@@ -1,0 +1,26 @@
+{
+  "name": "events-ops",
+  "tagline": "Events Ops for small business \u2014 local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.",
+  "topics": [
+    "events-ops",
+    "business",
+    "automation",
+    "ai-agents",
+    "local-first",
+    "offline"
+  ],
+  "agents": [
+    {
+      "name": "events-ops-planner",
+      "role": "Plan the day, week and priorities"
+    },
+    {
+      "name": "events-ops-tracker",
+      "role": "Track status, stock, money and deadlines"
+    },
+    {
+      "name": "events-ops-follow-up",
+      "role": "Draft reminders and follow-up messages for human approval"
+    }
+  ]
+}
